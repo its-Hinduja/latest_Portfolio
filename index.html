@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Hinduja - Personal Portfolio</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="51">
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light fixed-top shadow py-lg-0 px-4 px-lg-5 wow fadeIn"
+        data-wow-delay="0.1s">
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-between py-4 py-lg-0" id="navbarCollapse">
+            <div class="navbar-nav ms-auto py-0">
+                <a href="#home" class="nav-item nav-link active">Home</a>
+                <a href="#about" class="nav-item nav-link">About</a>
+                <a href="#skill" class="nav-item nav-link">Skills</a>
+                <a href="#service" class="nav-item nav-link">Services</a>
+            </div>
+            <!-- <a href="index.html" class="navbar-brand bg-secondary py-3 px-4 mx-3 d-none d-lg-block">
+                <h1 class="text-primary fw-bold m-0">ProMan</h1>
+            </a> -->
+            <div class="navbar-nav me-auto py-0">
+                <a href="#project" class="nav-item nav-link">Projects</a>
+                <a href="#contact" class="nav-item nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-light my-6 mt-0" id="home">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 py-6 pb-0 pt-lg-0">
+                    <h3 class="text-primary mb-3">I'm</h3>
+                    <h1 class="display-3 mb-3">Hinduja</h1>
+                    <h2 class="typed-text-output d-inline"></h2>
+                    <div class="typed-text d-none">Software Engineer, Web Designer, Frontend Developer, Backend
+                        Developer</div>
+                    <!-- <p class="text-muted fs-5 mt-3 mb-4 wow fadeInUp" data-wow-delay="0.3s">
+                        Java Full Stack, Python Full Stack, and MERN Stack Developer with specialized knowledge of Digital Marketing. Passionate about building robust web applications and designing engaging user experiences.
+                    </p> -->
+                    <div class="d-flex align-items-center pt-3">
+                        <a href="https://drive.google.com/file/d/1zxsN3cgBR67gSCuIwF7nmOISp_7meJa0/view?usp=sharing" target="_blank" class="btn btn-primary py-3 px-4 me-3">Download CV</a>
+                        <a href="#contact" class="btn btn-outline-primary py-3 px-4">Hire Me</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 position-relative">
+                    <div class="profile-replacement-container">
+                        <div class="hero-glow-sphere"></div>
+                        <!-- Code Terminal -->
+                        <div class="card-code wow zoomIn" data-wow-delay="0.2s">
+                            <div class="card-code-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="card-file-name" id="terminal-file-name">developer.js</span>
+                            </div>
+                            <div class="card-code-body">
+                                <pre><code id="live-code"><span class="keyword">const</span> developer = {
+  name: <span class="string">'Hinduja'</span>,
+  role: <span class="string">'Software Engineer'</span>
+};</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header End -->
+
+
+    <!-- Video Modal Start -->
+    <div class="modal modal-video fade" id="videoModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content rounded-0">
+                <div class="modal-header">
+                    <h3 class="modal-title" id="exampleModalLabel">Youtube Video</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- 16:9 aspect ratio -->
+                    <div class="ratio ratio-16x9">
+                        <iframe class="embed-responsive-item" src="" id="video" allowfullscreen
+                            allowscriptaccess="always" allow="autoplay"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Video Modal End -->
+
+
+    <!-- About Start -->
+    <div class="container-xxl py-6" id="about">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="d-flex align-items-center mb-5">
+                        <div class="years flex-shrink-0 text-center me-4">
+                            <h1 class="display-1 mb-0">2+</h1>
+                            <h5 class="mb-0">Years</h5>
+                        </div>
+                        <h3 class="lh-base mb-0">of professional experience as a Full Stack Developer</h3>
+                    </div>
+                    <p class="mb-4">Over 2 years of professional industry experience in Full Stack Development. I
+                        specialize in designing and developing modern, responsive, and scalable web applications.</p>
+                    <p class="mb-4">I have worked as a Frontend Developer at Alphagnito Technologies, where I developed
+                        and maintained production-level web applications while collaborating with cross-functional teams
+                        to deliver high-quality solutions.</p>
+                    <p class="mb-4">Along with frontend development, I have experience in Java Full Stack Development,
+                        Python Full Stack Development, and the MERN Stack. I also have practical knowledge of web
+                        development.</p>
+                    <p class="mb-0">I enjoy building clean, user-friendly applications with a strong focus on
+                        performance, accessibility, and responsive design.</p>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="about-achievements-grid">
+                        <div class="achievement-card">
+                            <div class="achievement-card-num">1+</div>
+                            <div class="achievement-card-lbl">Years Industry Experience</div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-card-num">30+</div>
+                            <div class="achievement-card-lbl">Projects Completed</div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-card-num">20+</div>
+                            <div class="achievement-card-lbl">Happy Clients</div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-card-num">100%</div>
+                            <div class="achievement-card-lbl">Project Delivery</div>
+                        </div>
+                        <div class="achievement-card featured">
+                            <div class="achievement-card-title">Frontend Developer</div>
+                            <div class="achievement-card-sub">Alphagnito Technologies</div>
+                        </div>
+                        <div class="achievement-card featured">
+                            <div class="achievement-card-title">2 Years Sales Department Head</div>
+                            <div class="achievement-card-sub">Solvoro Igniting Solutions</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Expertise Start -->
+    <div class="container-xxl py-6 pb-5" id="skill">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <h1 class="display-5 mb-5">Skills & Experience</h1>
+                    <p class="mb-4">Passionate about building scalable, high-performance web applications using modern
+                        technologies and best development practices.</p>
+                    <h3 class="mb-4">Core Expertise</h3>
+                    <div class="skill-list">
+                        <div class="skill mb-4">
+                            <div class="d-flex justify-content-between">
+                                <h6 class="font-weight-bold">Frontend Development</h6>
+                                <h6 class="font-weight-bold">95%</h6>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-primary" role="progressbar" aria-valuenow="95"
+                                    aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="skill mb-4">
+                            <div class="d-flex justify-content-between">
+                                <h6 class="font-weight-bold">Backend Development</h6>
+                                <h6 class="font-weight-bold">90%</h6>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="90"
+                                    aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="skill mb-4">
+                            <div class="d-flex justify-content-between">
+                                <h6 class="font-weight-bold">Python Full Stack Development</h6>
+                                <h6 class="font-weight-bold">85%</h6>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="85"
+                                    aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="skill mb-4">
+                            <div class="d-flex justify-content-between">
+                                <h6 class="font-weight-bold">MERN Stack Development</h6>
+                                <h6 class="font-weight-bold">95%</h6>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-dark" role="progressbar" aria-valuenow="95"
+                                    aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="skill mb-4">
+                            <div class="d-flex justify-content-between">
+                                <h6 class="font-weight-bold">Java Full Stack Development</h6>
+                                <h6 class="font-weight-bold">90%</h6>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-primary" role="progressbar" aria-valuenow="90"
+                                    aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="skill mb-4">
+                            <div class="d-flex justify-content-between">
+                                <h6 class="font-weight-bold">Responsive Web Design</h6>
+                                <h6 class="font-weight-bold">95%</h6>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="95"
+                                    aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="skill mb-4">
+                            <div class="d-flex justify-content-between">
+                                <h6 class="font-weight-bold">REST API Integration</h6>
+                                <h6 class="font-weight-bold">90%</h6>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-info" role="progressbar" aria-valuenow="90"
+                                    aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <ul class="nav nav-pills rounded border border-2 border-primary mb-5 d-flex">
+                        <li class="nav-item flex-fill">
+                            <button class="nav-link w-100 py-3 fs-5 active" data-bs-toggle="pill"
+                                href="#tab-1">Experience</button>
+                        </li>
+                        <li class="nav-item flex-fill">
+                            <button class="nav-link w-100 py-3 fs-5" data-bs-toggle="pill"
+                                href="#tab-2">Education</button>
+                        </li>
+                        <li class="nav-item flex-fill">
+                            <button class="nav-link w-100 py-3 fs-5" data-bs-toggle="pill"
+                                href="#tab-3">Certifications</button>
+                        </li>
+                    </ul>
+                    <div class="tab-content">
+                        <!-- Experience Tab -->
+                        <div id="tab-1" class="tab-pane fade show p-0 active">
+                            <div class="row g-4">
+                                <div class="col-12 mb-4">
+                                    <div
+                                        class="d-flex justify-content-between align-items-start align-items-sm-center flex-column flex-sm-row">
+                                        <h5 class="mb-1 mb-sm-0">Frontend Developer Intern</h5>
+                                        <span class="text-primary fw-bold">Alphagnito Technologies (Present)</span>
+                                    </div>
+                                    <hr class="text-primary my-2">
+                                    <ul class="text-muted ps-3 mb-0">
+                                        <li class="mb-1">Frontend Development: Worked on active code bases utilizing
+                                            HTML, CSS, JavaScript, React.js, Next.js, and Tailwind CSS.</li>
+                                        <li class="mb-1">Backend Development: Supported server-side and logic
+                                            integrations.</li>
+                                        <li class="mb-1">Frontend Testing: Verified cross-device responsiveness and UI
+                                            visual consistency.</li>
+                                        <li class="mb-1">Backend Testing: Wrote unit and integration test scripts to
+                                            verify logic functions.</li>
+                                        <li class="mb-1">Bug Fixing and Feature Enhancements: Participated in active
+                                            sprint updates and release cycles.</li>
+                                        <li>API Integration and Functional Testing: Tested endpoints and integrated data
+                                            layers dynamically.</li>
+                                    </ul>
+                                </div>
+                                <div class="col-12">
+                                    <div
+                                        class="d-flex justify-content-between align-items-start align-items-sm-center flex-column flex-sm-row">
+                                        <h5 class="mb-1 mb-sm-0">Sales Department Head</h5>
+                                        <span class="text-primary fw-bold">solvoro Igniting Solutions</span>
+                                    </div>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-primary mb-1 fw-bold">Duration: 2 Years</p>
+                                    <ul class="text-muted ps-3 mb-0">
+                                        <li class="mb-1">Managed the sales team and client relationships.</li>
+                                        <li class="mb-1">Coordinated software-related projects.</li>
+                                        <li class="mb-1">Worked closely with technical and business teams.</li>
+                                        <li>Improved customer engagement and business operations.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Education Tab -->
+                        <div id="tab-2" class="tab-pane fade show p-0">
+                            <div class="row g-4">
+                                <div class="col-12 mb-3">
+                                    <h5 class="mb-1">Besant Technologies</h5>
+                                    <span class="text-primary fw-bold d-block mb-2">Completed June 2025</span>
+                                    <hr class="text-primary my-2">
+                                    <p class="mb-1 fw-bold">Full Stack Development</p>
+                                    <p class="text-muted mb-0">Comprehensive training in modern web development technologies.</p>
+                                </div>
+                                <div class="col-12 mb-3">
+                                    <h5 class="mb-1">Paavai College of Engineering, Namakkal</h5>
+                                    <span class="text-primary fw-bold d-block mb-2">June 2020 - July 2024</span>
+                                    <hr class="text-primary my-2">
+                                    <p class="mb-1 fw-bold">Bachelor's in Computer Science and Engineering</p>
+                                    <p class="text-muted mb-0">Completed with 8.45 CGPA in 2024</p>
+                                </div>
+                                <div class="col-12 mb-3">
+                                    <h5 class="mb-1">Karur Vetri Vinayaka Matric Higher Secondary School, Karur</h5>
+                                    <span class="text-primary fw-bold d-block mb-2">June 2019 - March 2020</span>
+                                    <hr class="text-primary my-2">
+                                    <p class="mb-1 fw-bold">HSC Completed with 69% in 2020</p>
+                                </div>
+                                <div class="col-12">
+                                    <h5 class="mb-1">Government Girls Higher Secondary School, Mohanur</h5>
+                                    <span class="text-primary fw-bold d-block mb-2">June 2017 - March 2018</span>
+                                    <hr class="text-primary my-2">
+                                    <p class="mb-1 fw-bold">SSLC Completed with 86% in 2018</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Certifications Tab -->
+                        <div id="tab-3" class="tab-pane fade show p-0">
+                            <div class="row g-4">
+                                <div class="col-12 mb-3">
+                                    <div
+                                        class="d-flex justify-content-between align-items-start align-items-sm-center flex-column flex-sm-row">
+                                        <h5 class="mb-1 mb-sm-0">Full Stack Development</h5>
+                                        <span class="text-primary fw-bold">Completed June 2025</span>
+                                    </div>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-muted mb-0">Issued by: <strong>Besant Technologies</strong></p>
+                                </div>
+                                <div class="col-12 mb-3">
+                                    <div
+                                        class="d-flex justify-content-between align-items-start align-items-sm-center flex-column flex-sm-row">
+                                        <h5 class="mb-1 mb-sm-0">JavaScript for Beginners</h5>
+                                        <span class="text-primary fw-bold">Completed February 2025</span>
+                                    </div>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-muted mb-0">Issued by: <strong>Simplilearn (SkillUp)</strong></p>
+                                </div>
+                                <div class="col-12 mb-3">
+                                    <div
+                                        class="d-flex justify-content-between align-items-start align-items-sm-center flex-column flex-sm-row">
+                                        <h5 class="mb-1 mb-sm-0">Google Cybersecurity Course</h5>
+                                        <span class="text-primary fw-bold">Completed January 2024</span>
+                                    </div>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-muted mb-0">Issued by: <strong>Coursera / Google</strong></p>
+                                </div>
+                                <div class="col-12 mb-3">
+                                    <div
+                                        class="d-flex justify-content-between align-items-start align-items-sm-center flex-column flex-sm-row">
+                                        <h5 class="mb-1 mb-sm-0">Oracle Database Course</h5>
+                                        <span class="text-primary fw-bold">Completed October 2023</span>
+                                    </div>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-muted mb-0">Issued by: <strong>LinkedIn Learning</strong></p>
+                                </div>
+                                <div class="col-12">
+                                    <div
+                                        class="d-flex justify-content-between align-items-start align-items-sm-center flex-column flex-sm-row">
+                                        <h5 class="mb-1 mb-sm-0">Data Science with Python</h5>
+                                        <span class="text-primary fw-bold">Completed December 2022</span>
+                                    </div>
+                                    <hr class="text-primary my-2">
+                                    <p class="text-muted mb-0">Issued by: <strong>Verzeo</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Expertise End -->
+
+
+    <!-- Service Start -->
+    <div class="container-fluid bg-light my-5 py-6" id="service">
+        <div class="container">
+            <div class="row mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="col-12">
+                    <h1 class="display-5 mb-0">My Services</h1>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item rounded overflow-hidden position-relative">
+                        <img class="img-fluid w-100" src="img/service-1.png" alt="Full Stack Web Development">
+                        <!-- Default State Overlay -->
+                        <div
+                            class="service-default-overlay d-flex flex-column align-items-center justify-content-center">
+                            <div class="service-icon-wrapper-new mb-3">
+                                <i class="fa fa-laptop-code fa-3x"></i>
+                            </div>
+                            <h4 class="service-title-new text-white text-center px-3">Full Stack Web Development</h4>
+                        </div>
+                        <!-- Hover State Overlay -->
+                        <div
+                            class="service-hover-overlay d-flex flex-column align-items-center justify-content-center p-4">
+                            <p class="service-desc text-white text-center mb-4">End-to-end development of dynamic,
+                                scalable, and secure web applications tailored to your business needs.</p>
+                            <a class="btn btn-outline-light border-2 px-4" href="#contact">Inquire Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="service-item rounded overflow-hidden position-relative">
+                        <img class="img-fluid w-100" src="img/service-2.png" alt="Frontend Development">
+                        <!-- Default State Overlay -->
+                        <div
+                            class="service-default-overlay d-flex flex-column align-items-center justify-content-center">
+                            <div class="service-icon-wrapper-new mb-3">
+                                <i class="fa fa-code fa-3x"></i>
+                            </div>
+                            <h4 class="service-title-new text-white text-center px-3">Frontend Development<br>(React.js
+                                & Next.js)</h4>
+                        </div>
+                        <!-- Hover State Overlay -->
+                        <div
+                            class="service-hover-overlay d-flex flex-column align-items-center justify-content-center p-4">
+                            <p class="service-desc text-white text-center mb-4">Building responsive, highly interactive,
+                                and search-engine-optimized user interfaces using modern React and Next.js.</p>
+                            <a class="btn btn-outline-light border-2 px-4" href="#contact">Inquire Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item rounded overflow-hidden position-relative">
+                        <img class="img-fluid w-100" src="img/service-3.png" alt="Backend Development">
+                        <!-- Default State Overlay -->
+                        <div
+                            class="service-default-overlay d-flex flex-column align-items-center justify-content-center">
+                            <div class="service-icon-wrapper-new mb-3">
+                                <i class="fa fa-server fa-3x"></i>
+                            </div>
+                            <h4 class="service-title-new text-white text-center px-3">Backend Development<br>(Java
+                                Spring Boot & Node.js)</h4>
+                        </div>
+                        <!-- Hover State Overlay -->
+                        <div
+                            class="service-hover-overlay d-flex flex-column align-items-center justify-content-center p-4">
+                            <p class="service-desc text-white text-center mb-4">Designing robust server-side logic,
+                                database architectures, and secure web services using Java Spring Boot and Node.js.</p>
+                            <a class="btn btn-outline-light border-2 px-4" href="#contact">Inquire Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item rounded overflow-hidden position-relative">
+                        <img class="img-fluid w-100" src="img/service-4.png" alt="REST API Development">
+                        <!-- Default State Overlay -->
+                        <div
+                            class="service-default-overlay d-flex flex-column align-items-center justify-content-center">
+                            <div class="service-icon-wrapper-new mb-3">
+                                <i class="fa fa-network-wired fa-3x"></i>
+                            </div>
+                            <h4 class="service-title-new text-white text-center px-3">REST API Development<br>&
+                                Integration</h4>
+                        </div>
+                        <!-- Hover State Overlay -->
+                        <div
+                            class="service-hover-overlay d-flex flex-column align-items-center justify-content-center p-4">
+                            <p class="service-desc text-white text-center mb-4">Developing secure, standard-compliant
+                                RESTful APIs and seamless third-party integrations for smooth data exchange.</p>
+                            <a class="btn btn-outline-light border-2 px-4" href="#contact">Inquire Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="service-item rounded overflow-hidden position-relative">
+                        <img class="img-fluid w-100" src="img/service-5.png" alt="E-commerce Website Development">
+                        <!-- Default State Overlay -->
+                        <div
+                            class="service-default-overlay d-flex flex-column align-items-center justify-content-center">
+                            <div class="service-icon-wrapper-new mb-3">
+                                <i class="fa fa-shopping-cart fa-3x"></i>
+                            </div>
+                            <h4 class="service-title-new text-white text-center px-3">E-commerce Website<br>Development
+                            </h4>
+                        </div>
+                        <!-- Hover State Overlay -->
+                        <div
+                            class="service-hover-overlay d-flex flex-column align-items-center justify-content-center p-4">
+                            <p class="service-desc text-white text-center mb-4">Creating custom, user-friendly, and
+                                conversion-optimized e-commerce platforms with secure checkout and payment systems.</p>
+                            <a class="btn btn-outline-light border-2 px-4" href="#contact">Inquire Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item rounded overflow-hidden position-relative">
+                        <img class="img-fluid w-100" src="img/service-6.png" alt="Website Maintenance & Bug Fixing">
+                        <!-- Default State Overlay -->
+                        <div
+                            class="service-default-overlay d-flex flex-column align-items-center justify-content-center">
+                            <div class="service-icon-wrapper-new mb-3">
+                                <i class="fa fa-tools fa-3x"></i>
+                            </div>
+                            <h4 class="service-title-new text-white text-center px-3">Website Maintenance<br>& Bug
+                                Fixing</h4>
+                        </div>
+                        <!-- Hover State Overlay -->
+                        <div
+                            class="service-hover-overlay d-flex flex-column align-items-center justify-content-center p-4">
+                            <p class="service-desc text-white text-center mb-4">Providing continuous updates,
+                                performance optimization, troubleshooting, and immediate bug resolution to keep your
+                                site running smoothly.</p>
+                            <a class="btn btn-outline-light border-2 px-4" href="#contact">Inquire Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Service End -->
+
+
+    <!-- Projects Start -->
+    <div class="container-xxl py-6 pt-5" id="project">
+        <div class="container">
+            <div class="row g-5 mb-5 align-items-center wow fadeInUp" data-wow-delay="0.1s">
+                <div class="col-lg-6">
+                    <h1 class="display-5 mb-0">My Projects</h1>
+                </div>
+                <div class="col-lg-6 text-lg-end">
+                    <ul class="list-inline mx-n3 mb-0" id="portfolio-flters">
+                        <li class="mx-3 active" data-filter="*">All Projects</li>
+                        <li class="mx-3" data-filter=".first">Frontend Projects</li>
+                        <li class="mx-3" data-filter=".second">Full Stack Projects</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row g-4 portfolio-container wow fadeInUp" data-wow-delay="0.1s">
+                <!-- Project 1 -->
+                <div class="col-lg-4 col-md-6 portfolio-item first">
+                    <div class="portfolio-img rounded overflow-hidden position-relative">
+                        <img class="img-fluid portfolio-project-img" src="img/pizza.png" alt="Pizza Website">
+                        <div class="portfolio-btn">
+                            <button class="btn btn-lg-square btn-secondary border-2 mx-1 project-info-btn"
+                                data-bs-toggle="modal" data-bs-target="#projectModal" data-title="Pizza Website"
+                                data-image="img/pizza.png"
+                                data-description="A modern and responsive pizza restaurant website built to provide an engaging browsing experience for customers. The website features an attractive hero section, interactive navigation, featured pizza collections, special offers, and customer-focused content with smooth scrolling and subtle animations. Designed using a clean and visually appealing layout, it ensures seamless responsiveness across desktop, tablet, and mobile devices while highlighting the restaurant's menu and brand effectively."
+                                data-tech="HTML5, CSS3, JavaScript" data-url="https://pizza-website-zuiw.vercel.app/">
+                                <i class="fa fa-eye text-primary"></i>
+                            </button>
+                            <a class="btn btn-lg-square btn-secondary border-2 mx-1"
+                                href="https://pizza-website-zuiw.vercel.app/" target="_blank"><i
+                                    class="fa fa-link text-primary"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="col-lg-4 col-md-6 portfolio-item second">
+                    <div class="portfolio-img rounded overflow-hidden position-relative">
+                        <img class="img-fluid portfolio-project-img" src="img/coffee_website_image_1.png"
+                            alt="Coffee Website">
+                        <div class="portfolio-btn">
+                            <button class="btn btn-lg-square btn-secondary border-2 mx-1 project-info-btn"
+                                data-bs-toggle="modal" data-bs-target="#projectModal" data-title="Coffee Website"
+                                data-image="img/coffee_website_image_1.png"
+                                data-description="A modern and responsive coffee shop landing page designed to create an inviting online presence for a café or coffee brand. The website features an elegant hero section, featured coffee products, menu highlights, customer testimonials, and contact information. With smooth scrolling, interactive elements, and a visually appealing layout, it delivers a seamless browsing experience across desktop, tablet, and mobile devices while effectively showcasing the brand and its offerings."
+                                data-tech="HTML5, CSS3, JavaScript" data-url="https://coffee-website-rust.vercel.app/">
+                                <i class="fa fa-eye text-primary"></i>
+                            </button>
+                            <a class="btn btn-lg-square btn-secondary border-2 mx-1"
+                                href="https://coffee-website-rust.vercel.app/" target="_blank"><i
+                                    class="fa fa-link text-primary"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="col-lg-4 col-md-6 portfolio-item first">
+                    <div class="portfolio-img rounded overflow-hidden position-relative">
+                        <img class="img-fluid portfolio-project-img" src="img/camping.png" alt="Camping Website">
+                        <div class="portfolio-btn">
+                            <button class="btn btn-lg-square btn-secondary border-2 mx-1 project-info-btn"
+                                data-bs-toggle="modal" data-bs-target="#projectModal" data-title="Camping Website"
+                                data-image="img/camping.png"
+                                data-description="A modern and responsive camping website designed to showcase outdoor adventures, camping destinations, and travel experiences. The website features an attractive hero section, destination highlights, activity cards, image galleries, and a clean navigation layout. Built with a mobile-first approach, it delivers a smooth browsing experience across all devices using interactive UI elements and engaging animations."
+                                data-tech="HTML, CSS, JavaScript"
+                                data-url="https://camping-website-git-main-odellao7s-projects.vercel.app/">
+                                <i class="fa fa-eye text-primary"></i>
+                            </button>
+                            <a class="btn btn-lg-square btn-secondary border-2 mx-1"
+                                href="https://camping-website-git-main-odellao7s-projects.vercel.app/"
+                                target="_blank"><i class="fa fa-link text-primary"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="col-lg-4 col-md-6 portfolio-item second">
+                    <div class="portfolio-img rounded overflow-hidden position-relative">
+                        <img class="img-fluid portfolio-project-img" src="img/deamon.png" alt="The Daemon">
+                        <div class="portfolio-btn">
+                            <button class="btn btn-lg-square btn-secondary border-2 mx-1 project-info-btn"
+                                data-bs-toggle="modal" data-bs-target="#projectModal"
+                                data-title="The Daemon – Gym Apparel E-Commerce Website" data-image="img/deamon.png"
+                                data-description="A modern and responsive e-commerce platform for premium gym apparel and fitness accessories. This was my first production-level e-commerce project after joining the company, where I contributed to both the front-end and back-end development. I worked on building responsive user interfaces, integrating APIs, managing product and order data, and implementing scalable server-side functionality to deliver a seamless shopping experience. The website is currently live and actively in use."
+                                data-tech="Next.js, Node.js, Express.js, MySQL, HTML5, CSS3, JavaScript (ES6+)"
+                                data-url="https://thedaemon.in/">
+                                <i class="fa fa-eye text-primary"></i>
+                            </button>
+                            <a class="btn btn-lg-square btn-secondary border-2 mx-1" href="https://thedaemon.in/"
+                                target="_blank"><i class="fa fa-link text-primary"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="col-lg-4 col-md-6 portfolio-item first">
+                    <div class="portfolio-img rounded overflow-hidden position-relative">
+                        <img class="img-fluid portfolio-project-img" src="img/academian.png" alt="Academy E-Book">
+                        <div class="portfolio-btn">
+                            <button class="btn btn-lg-square btn-secondary border-2 mx-1 project-info-btn"
+                                data-bs-toggle="modal" data-bs-target="#projectModal" data-title="Academy E-Book to Interactive Web Experience"
+                                data-image="img/academian.png"
+                                data-description="An end-to-end e-learning project converting digital e-books and Figma designs into interactive, responsive web experiences. I independently managed the frontend implementation using HTML, CSS, and JavaScript, ensuring high-fidelity design translation and seamless integration into a CMI5-compatible learning player. Responsibilities included continuous updates, visual testing, and coordinating the complete workflow from source files to final delivery for a large-scale US-based platform."
+                                data-tech="HTML, CSS, JavaScript, CMI5 Player, Figma" data-url="">
+                                <i class="fa fa-eye text-primary"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="col-lg-4 col-md-6 portfolio-item second">
+                    <div class="portfolio-img rounded overflow-hidden position-relative">
+                        <img class="img-fluid portfolio-project-img" src="img/portfolio.png" alt="Digital Portfolio Website">
+                        <div class="portfolio-btn">
+                            <button class="btn btn-lg-square btn-secondary border-2 mx-1 project-info-btn"
+                                data-bs-toggle="modal" data-bs-target="#projectModal" data-title="Digital Portfolio Website (React.js)"
+                                data-image="img/portfolio.png"
+                                data-description="A modern and interactive digital portfolio website developed to showcase my skills, projects, and experience. As one of my first projects built with React.js, it helped me gain hands-on experience with component-based development and responsive web design. The portfolio includes sections such as About Me, Skills, Projects, and Contact Information, allowing visitors to easily explore my background. Focused on creating a clean, user-friendly, and visually appealing interface, this project effectively highlights my technical capabilities while strengthening my front-end development skills in building dynamic web applications."
+                                data-tech="React.js, HTML5, CSS3, JavaScript" data-url="https://react-portfolio-3w3u.vercel.app/">
+                                <i class="fa fa-eye text-primary"></i>
+                            </button>
+                            <a class="btn btn-lg-square btn-secondary border-2 mx-1" href="https://react-portfolio-3w3u.vercel.app/" target="_blank"><i
+                                    class="fa fa-link text-primary"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Projects End -->
+
+
+
+
+
+    <!-- Contact Start -->
+    <div class="contact-section" id="contact">
+        <div class="contact-container">
+            <h1 class="contact-heading">Let's Work Together</h1>
+            <p class="contact-intro-desc">Need a website developed? Looking for full-stack development, sales-related services, or a college project? I can help with everything from small-scale college projects to larger, advanced projects. Feel free to contact me and discuss your requirements.</p>
+            <div class="contact-layout">
+
+                <!-- Left Column -->
+                <div class="contact-left">
+                    <div class="contact-info-item">
+                        <p class="contact-info-label">Role:</p>
+                        <h3 class="contact-info-value">FullStack Developer</h3>
+                    </div>
+                    <hr class="contact-divider">
+                    <div class="contact-info-item">
+                        <p class="contact-info-label">Location:</p>
+                        <h3 class="contact-info-value">Chennai, Tamil Nadu, India</h3>
+                    </div>
+                    <hr class="contact-divider">
+                    <div class="contact-info-item">
+                        <p class="contact-info-label">Mail me:</p>
+                        <h3 class="contact-info-value">hinduja0705@gmail.com</h3>
+                    </div>
+                    <hr class="contact-divider">
+                    <div class="contact-info-item">
+                        <p class="contact-info-label">Call me:</p>
+                        <h3 class="contact-info-value">+91 8072647995</h3>
+                    </div>
+                    <hr class="contact-divider">
+                    <div class="contact-info-item contact-info-item--follow" style="display: flex; align-items: center; gap: 1rem; flex-wrap: nowrap;">
+                        <p class="contact-info-label" style="margin-bottom: 0; white-space: nowrap;">Follow me:</p>
+                        <div class="contact-socials" style="padding-top: 0;">
+                            <a class="contact-social-btn btn btn-square btn-primary rounded-2" href="https://github.com/its-Hinduja" target="_blank"><i class="fab fa-github"></i></a>
+                            <a class="contact-social-btn btn btn-square btn-primary rounded-2" href="https://www.linkedin.com/in/hinduja-balakrishnan-2750a8220/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="contact-social-btn btn btn-square btn-primary rounded-2" href="https://www.instagram.com/code_script07?igsi=dm9kYXdmcTZudzMy" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a class="contact-social-btn btn btn-square btn-primary rounded-2" href="https://wa.me/918072647995" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="contact-right">
+                    <form id="contactForm" class="contact-form">
+                        <div class="contact-form-grid">
+                            <div class="contact-form-field">
+                                <input type="text" class="form-control custom-form-control" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="contact-form-field">
+                                <input type="email" class="form-control custom-form-control" id="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="contact-form-field">
+                                <input type="tel" class="form-control custom-form-control" id="phone" name="phone" placeholder="Phone Number" required>
+                            </div>
+                            <div class="contact-form-field">
+                                <input type="text" class="form-control custom-form-control" id="service" name="service" placeholder="Service / Project Type" required>
+                            </div>
+                            <div class="contact-form-field contact-form-field--full">
+                                <textarea class="form-control custom-form-control contact-textarea" placeholder="Message" id="message" name="message" required></textarea>
+                            </div>
+                            <div class="contact-form-field contact-form-field--full">
+                                <div id="formMessage" class="d-none alert"></div>
+                            </div>
+                            <div class="contact-form-field contact-form-field--full">
+                                <button class="btn btn-primary contact-submit-btn" type="submit" id="submitBtn">
+                                    <span id="submitText">Send Message</span>
+                                    <span id="submitLoading" class="d-none">
+                                        <span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Sending...
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- Contact End -->
+
+
+    <!-- Copyright Start -->
+    <div class="container-fluid bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-end" style="text-align: right;">
+                    &copy; Hinduja. All Rights Reserved.
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+    <!-- Project Details Modal Start -->
+    <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content rounded-0">
+                <div class="modal-header">
+                    <h3 class="modal-title" id="projectModalLabel">Project Details</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <div class="row g-0">
+                        <div class="col-lg-6">
+                            <img id="modalProjectImage" src="" class="img-fluid w-100"
+                                style="object-fit: contain; max-height: 80vh;" alt="Project Image">
+                        </div>
+                        <div class="col-lg-6 p-4 p-lg-5 d-flex flex-column">
+                            <h2 id="modalProjectTitle" class="mb-4">Project Title</h2>
+                            <h5 class="mb-3">Description:</h5>
+                            <p id="modalProjectDescription" class="mb-4">Project description.</p>
+                            <h5 class="mb-3">Technologies Used:</h5>
+                            <p id="modalProjectTech" class="mb-4">Technologies.</p>
+                            <div class="mt-auto pt-4 border-top" id="modalProjectUrlWrapper">
+                                <h5 class="mb-3">Project URL:</h5>
+                                <a id="modalProjectUrl" href="#" target="_blank" class="btn btn-primary py-2 px-4">View
+                                    Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Project Details Modal End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/typed/typed.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
