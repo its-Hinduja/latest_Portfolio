@@ -153,6 +153,7 @@
             html: `<span class="keyword">const</span> developer = {
   name: <span class="string">'Hinduja'</span>,
   roles: [
+    <span class="string">'Fullstack Developer'</span>,
     <span class="string">'Software Engineer'</span>,
     <span class="string">'Web Designer'</span>,
     <span class="string">'Frontend Developer'</span>,
